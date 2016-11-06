@@ -1,4 +1,24 @@
 Welcome to the dotnet-version wiki!
+## Basic Usage
+Include this in the tools section of your project.json. It's available via nuget:
+```json
+{
+  "tools": {
+    "dotnet-version": "1.1.0"
+  }
+}
+```
+From the project's directory, the dotnet command "version" is now available (`dotnet version`).
+```
+Usage:  [options] [command]
+
+Options:
+  -? | -help  Show help information
+
+Commands:
+  read
+  set
+```
 
 ## Commands
 #### Set
